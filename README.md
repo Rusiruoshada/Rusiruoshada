@@ -166,10 +166,7 @@ Building knowledge around containerization and modern infrastructure.
 
 <br>
 
-## 📈 Contribution Activity
-<div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rusiruoshada&theme=tokyo-night&hide_border=true&area=true"/>
-</div>
+
 
 <br>
 
